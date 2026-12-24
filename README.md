@@ -1,8 +1,14 @@
-# Weather App
+# Weatherly
 
 A simple, responsive weather app. Search any city to see the current weather and a 5-day forecast.
 
-**Live demo:** add your Vercel link here
+**Live demo:** https://weather-app-velasais-projects.vercel.app/
+
+## Demo
+
+[![Weather App Preview](images/preview.png)](https://weather-app-velasais-projects.vercel.app/)
+
+*Click the image to open the live app.*
 
 ## Features
 
@@ -19,6 +25,7 @@ A simple, responsive weather app. Search any city to see the current weather and
 - HTML5, CSS3, JavaScript (no frameworks)
 - [Open-Meteo](https://open-meteo.com/) Geocoding and Forecast APIs (free, no API key)
 - Fetch API with async/await
+- Deployed on Vercel
 
 ## What I learned
 
